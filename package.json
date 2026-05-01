@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-session-tools",
+  "version": "0.1.1",
+  "description": "OpenCode plugin that exposes current session info and session renaming tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "session"
+  ],
+  "license": "MIT",
+  "author": "5739n4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/5739n4/opencode-session-tools.git"
+  },
+  "homepage": "https://github.com/5739n4/opencode-session-tools#readme",
+  "bugs": {
+    "url": "https://github.com/5739n4/opencode-session-tools/issues"
+  },
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun && tsc --emitDeclarationOnly --declaration --outDir dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest",
+    "@types/bun": "latest",
+    "typescript": "^5.8.2"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "*"
+  }
+}
